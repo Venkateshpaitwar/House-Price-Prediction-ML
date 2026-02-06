@@ -5,12 +5,11 @@ This project implements an end-to-end machine learning pipeline to predict house
 
 ## Steps Performed
 - Data loading and cleaning
-- Exploratory Data Analysis (EDA)
 - Feature-target separation
 - Train-test split
 - Baseline model comparison (Linear Regression, Random Forest)
 - Final model using XGBoost Regressor
-- Model evaluation using MAE and R²
+- Model evaluation 
 - Refactored workflow using Scikit-learn Pipeline and ColumnTransformer
 
 ## Models Used
@@ -26,8 +25,3 @@ This project implements an end-to-end machine learning pipeline to predict house
 - Importance of baseline models
 - Preventing data leakage using pipelines
 - Handling categorical variables safely
-
-## Future Improvements
-- Hyperparameter tuning using GridSearchCV
-- Cross-validation
-- Model deployment
