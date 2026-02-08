@@ -25,3 +25,5 @@ This project implements an end-to-end machine learning pipeline to predict house
 - Importance of baseline models
 - Preventing data leakage using pipelines
 - Handling categorical variables safely
+
+-- Author : Venkatesh Paitwar
